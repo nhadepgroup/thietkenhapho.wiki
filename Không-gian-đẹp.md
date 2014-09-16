@@ -9,6 +9,7 @@ Bạn biết đấy, bản thân chúng ta vốn yêu cái đẹp và nhu cầu 
 
 ![không gian đẹp 2](http://maubietthu.org/wp-content/uploads/2014/06/7.jpg)
 **Phòng khách rộng rãi – Ảnh 2**
+
 Là nơi sinh hoạt chung cho cả nhà, nên[phòng khách](http://maubietthu.org/thiet-ke-noi-that-co-dien/) có một vị trí rất quan trọng trong ngôi nhà. Để đáp ứng yêu cầu đó, không gian này cần rộng rãi thoáng mát. Hãy nhớ, chọn một vị trí thật rộng, có tầm nhìn đẹp để bố trí phòng khách, thay vì một căn phòng khép kín, chật hẹp. Vì nếu có nhiều khách đến thăm, chắc chắn bạn không muốn chứng kiến mọi người phải ngồi chồng lên nhau, ai cũng toát mồ hôi vì bí bách vì căn phòng bé không đủ chỗ ngồi.
 
 ![không gian đẹp 3](http://maubietthu.org/wp-content/uploads/2014/06/12.jpg)
@@ -25,6 +26,7 @@ Trong bảng màu thiết kế có hàng ngàn màu, có màu nóng, màu lạnh
 
 ![không gian đẹp 5](http://maubietthu.org/wp-content/uploads/2014/06/52.jpg)
 **Sử dụng đồ nội thất cung tông màu - Ảnh 5**
+
 Chẳng ai hạn chế bạn sáng tạo, bắt bạn không được phối màu khác. Chỉ là đưa ra một số lưu ý, giúp bạn làm đẹp thôi. [Nhà Đẹp](http://maubietthu.org/) cũng vậy, chúng tôi khuyên bạn hãy sử dụng đồ trang trí nhỏ như đèn, rèm treo tường có nét màu sắc tương đồng với bàn ghế để tạo không gian đồng nhất mà không bị cô lập.
 
 ![không gian đẹp 6](http://maubietthu.org/wp-content/uploads/2014/06/63.jpg)
