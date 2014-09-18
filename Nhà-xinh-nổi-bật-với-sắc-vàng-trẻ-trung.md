@@ -1,4 +1,4 @@
-                                # NHÀ XINH NỔI BẬT VỚI SẮC VÀNG TRẺ TRUNG
+# NHÀ XINH NỔI BẬT VỚI SẮC VÀNG TRẺ TRUNG
 
 Những phương án màu sắc truyền thống, tuy đảm bảo độ an toàn về mặt thẩm mĩ, song nó khó có thể gây được ấn tượng. Vì vậy, nếu có ý tưởng làm mới, khác lạ thì bạn hãy thử trải nghiệm một số gợi ý về sắc vàng tươi. Một chút nhấn nhá, một chút phá cách của màu vàng sẽ giúp cho không gian nhà bạn không chỉ thêm xinh mà còn rất hoàn hảo đó.
 
@@ -41,5 +41,5 @@ Sắc độ của từng màu sắc sẽ mang đến cho người sử dụng nh
 
 Phòng khách, hay phòng ngủ đều có thể dùng màu vàng để tô điểm. Vì vậy, bạn có thể thoải mái vận dụng để làm mới tổ ấm xinh của mình.
 
-                                                                                            **Ảnh: sưu tầm**
-                                                                                         **Minh Xuân – Nhà Đẹp**
+**Ảnh: sưu tầm*
+**Minh Xuân – Nhà Đẹp**
