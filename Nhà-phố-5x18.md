@@ -27,4 +27,4 @@ Bên cạnh đó, màu xanh cũng được bày trí hợp lí để tạo khôn
 
 Một kiến trúc đẹp không chỉ đòi hỏi yêu cầu về hình dáng mà còn đề cao tính nghệ thuật thẩm mĩ. Và nếu gia chủ là người thích sự sáng tạo, phá cách thì hãy lựa chọn cho mình một ngôi nhà vui vẻ, hạnh phúc như **thiết kế nhà phố** 5x18 của chúng tôi.
 
-** Minh Xuân  - Nhà Đẹp**
+**Minh Xuân - Nhà Đẹp**
