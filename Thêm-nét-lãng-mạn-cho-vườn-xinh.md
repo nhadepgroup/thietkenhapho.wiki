@@ -32,13 +32,13 @@ Trong trang trí khu vườn, lối đi là phần mà gia chủ ít khi để �
  
 ![them-net-lang-man-cho-vuon-xinh-7](http://maubietthu.org/wp-content/uploads/2014/08/them-net-lang-man-cho-vuon-xinh-7.jpg)
 
-** Đá lát quanh sân vườn tạo lối đi sạch sẽ – Ảnh 5**
+**Đá lát quanh sân vườn tạo lối đi sạch sẽ – Ảnh 5**
  
 ## 4. Biến tấu hàng rào cho vườn xinh
  
 ![them-net-lang-man-cho-vuon-xinh-4](http://maubietthu.org/wp-content/uploads/2014/08/them-net-lang-man-cho-vuon-xinh-4.jpg)
 
-** Hàng rào xinh xắn với hoa leo tô điểm cho ngôi nhà xinh – Ảnh 6**
+**Hàng rào xinh xắn với hoa leo tô điểm cho ngôi nhà xinh – Ảnh 6**
  
 Khoác bộ áo màu hồng đầy nắng, hàng rào trắng quen thuộc bỗng chốc trở nên kiêu sa và quyến rũ lạ thường. Một chút  gió xuân nhẹ qua, một chút hương hoa tường vy thoảng bay, một màu hoa rực rỡ trên nền xanh biếc…  như cánh cửa mở rộng đón chào du khách đến với khu vườn xinh.
  
@@ -46,7 +46,7 @@ Khoác bộ áo màu hồng đầy nắng, hàng rào trắng quen thuộc bỗn
  
 ![them-net-lang-man-cho-vuon-xinh-5](http://maubietthu.org/wp-content/uploads/2014/08/them-net-lang-man-cho-vuon-xinh-5.jpg)
 
-** Góc sân vườn đầy nắng – Ảnh 7**
+**Góc sân vườn đầy nắng – Ảnh 7**
  
 Tạo điểm nhấn cho khu vườn là việc chưa bao giờ dễ dàng. Bởi mỗi phong cách trang trí sẽ có một cách thiết kế riêng, tùy vào góc độ mà điểm nhấn ấy có thích hợp hay không. Tuy nhiên, vẫn có cách tạo điểm nhấn ấn tượng khá đơn giản. Bỏ chút thời gian tìm chiếc ghế mộc ưng ý và đặt chúng dưới tán cây rợp mát là  bạn đã có một không gian của riêng mình. Cầu kì hơn chút có thể sắm hẳn bộ bàn ghế và bày thêm vài chậu hoa nhỏ… thế là bạn đã có những bữa tiệc ngoài trời lí tưởng rồi.
  
@@ -57,5 +57,7 @@ Tạo điểm nhấn cho khu vườn là việc chưa bao giờ dễ dàng. Bở
 Với những gợi ý của Nhà Đẹp, thêm nét lãng mạn cho vườn xinh thật dễ dàng. Vậy bạn còn chần chừ gì nữa mà không thực hiện ngay cho mình một khu vườn tương lai.
 
 Ảnh: sưu tầm
+
 **Minh Xuân – Nhà Đẹp**
+
 Tham khao [thiet ke san vuon](http://maubietthu.org/mau-biet-thu-vuon/) tại Nhà Đẹp
