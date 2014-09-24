@@ -4,7 +4,7 @@ Trang trí sân vườn không đơn thuần là thiết kế trên bản vẽ m
  
 ## 1. Trang trí cổng hoa chào đón khách ghé thăm
 
-![Thêm nét lãng mạn cho vườn xinh - 1](http://maubietthu.org/wp-content/uploads/2014/08/them-net-lang-man-cho-vuon-xinh-1.jpg)
+(http://maubietthu.org/wp-content/uploads/2014/08/them-net-lang-man-cho-vuon-xinh-1.jpg)
 
 Trang trí hoa tươi quanh tường nhà – Ảnh 1
  
