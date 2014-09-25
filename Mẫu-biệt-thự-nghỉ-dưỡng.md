@@ -16,7 +16,7 @@ Nhằm phục vụ nhu cầu nghỉ ngơi, thư giãn của nhiều gia đình, 
 
 Yếu tố giải trí thư giãn được xem là quan trọng nhất trong thiết kế biệt thự nghỉ dưỡng. Do đó, biệt thự dù sử dụng lối kiến trúc hiện đại hay cổ điển đều phải tạo ra nhiều không gian mở. Các phòng ốc khong nên khép kín mà cần hài hòa thiên nhiên để gia chủ cảm nhận được không khí trong lành, bình yên.
 
-Một hồ bơi cách điệu ngay trong sân vườn trước nhà hay một khuôn viên spa tiện nghi cạnh bãi biển tưởng chừng chỉ là ý nghĩ mơ tưởng đã được kiến trúc sư biến hóa thanh không gian nghỉ ngơi lí tưởng. Chính ý tưởng này đã giúp [kiến trúc biệt thự](http://nhadep-group.com/kien-truc/biet-thu.html)hoàn thiện vai trò nghỉ dưỡng của mình.
+Một hồ bơi cách điệu ngay trong sân vườn trước nhà hay một khuôn viên spa tiện nghi cạnh bãi biển tưởng chừng chỉ là ý nghĩ mơ tưởng đã được kiến trúc sư biến hóa thanh không gian nghỉ ngơi lí tưởng. Chính ý tưởng này đã giúp [kiến trúc biệt thự](http://nhadep-group.com/kien-truc/biet-thu.html) hoàn thiện vai trò nghỉ dưỡng của mình.
 
 ![mau-biet-thu-nghi-duong](http://nhadep-group.com/images/root/thietke/bietthu/thumbnail/mau-biet-thu-nghi-duong/mau_biet_thu_nghi_duong-5.png)
 
@@ -28,7 +28,7 @@ Biệt thự nghỉ dưỡng rất cần không gian yên tĩnh và thoáng mát
 
 ![mau-biet-thu-nghi-duong](http://nhadep-group.com/images/root/thietke/bietthu/thumbnail/mau-biet-thu-nghi-duong/biet_thu_nghi_duong-3.png)
 
-**Thiết kế kiến trúc hài hòa cảnh quan thiên nhiên tạo không gian trong lành cho[biet thu ven bien](http://nhadep-group.com/tu-van/trang-tin-kien-truc/107-thiet-ke-biet-thu/371-tu-van-thiet-ke-biet-thu-ven-bien.html) - Ảnh 4**
+**Thiết kế kiến trúc hài hòa cảnh quan thiên nhiên tạo không gian trong lành cho [biet thu ven bien](http://nhadep-group.com/tu-van/trang-tin-kien-truc/107-thiet-ke-biet-thu/371-tu-van-thiet-ke-biet-thu-ven-bien.html) - Ảnh 4**
 
 Nghỉ ngơi thư giãn cần không gian thật yên tĩnh, vì vậy phối cảnh sân vườn trong các biệt thự nghỉ dưỡng khá nhẹ nhàng. Nắng lướt trên cỏ, gió vườn nụ hoa xinh, bướm trắng tung tăng bay lượn, trời xanh trong vắt, mây lơ lửng như sánh vai cùng nhau tạo nên khung cảnh thiên nhiên tuyệt vời. Một không gian đầy sức sống tươi mới sẽ luôn là nơi nuôi dưỡng tâm hồn tốt nhất.
 
