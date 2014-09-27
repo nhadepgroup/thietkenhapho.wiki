@@ -1,4 +1,3 @@
-# BIỆT THỰ ĐẸP 1 TẦNG
 
 Một màu xanh dương dịu mát cho cả kiến trúc và sân vườn, một thiết kế hoàn toàn thả mình vào thiên nhiên. Đó là ưu điểm tuyệt vời của thiết kế **biệt thự đẹp 1 tầng**.
 
@@ -22,7 +21,7 @@ Kiến trúc chìm vào không gian, thiên nhiên làm nền cho kiến trúc �
 
 ![thiet ke biet thu dep1 tang-2](http://maubietthu.org/wp-content/uploads/2014/09/thiet-ke-biet-thu-dep1-tang-2.jpg)
 
-**Kiến trúc [biet thu dep 1 tang](http://maubietthu.org/biet-thu-dep-1-tang/) màu trắng kết hợp ăn ý với màu xanh thiên nhiên – Ảnh 3**
+**Kiến trúc **[biet thu dep 1 tang](http://maubietthu.org/biet-thu-dep-1-tang/)** màu trắng kết hợp ăn ý với màu xanh thiên nhiên – Ảnh 3**
 
 Biển xanh, trời xanh, nước xanh… thêm sân vườn xanh thật là tuyệt vời. Sự đồng bộ về màu sắc tạo hiệu ứng thẩm mĩ cao. Sự mênh mông của biển lớn, cô đơn lạnh lẽo của bầu trời rộng đã hoàn toàn bị xóa tan bởi sức sống mãnh liệt của có cây hoa lá. Nó hòa quyện vào khung cảnh với nét đẹp tự nhiên vốn có và thay nhau làm nên cho kiến trúc.
 Dừa nghiêng mình trong nắng, cát vườn đùa với sóng biển, vị mặn của biển phả vào không gian. Những yếu tố tự nhiên ấy giúp biệt thự miền biển mang một vẻ đẹp giản dị và sức cuốn hút khó chối từ.
