@@ -1,6 +1,7 @@
 Tường xanh hay vườn đứng - một thuật ngữ lạ xuất hiện trong ngôn ngữ kiến trúc xây dựng khiến không ít người ngỡ ngàng. Không chỉ có tính thẩm mỹ cao mà còn có khả năng giảm thiểu tác hại của khói bụi, ô nhiễm. Hãy cùng Nhà Đẹp tìm hiểu cách tạo [ không gian đẹp với thiết kế tường xanh lạ mắt](http://nhadep-group.com/tu-van/1265-khong-gian-dep-voi-thiet-ke-tuong-xanh-la-mat.html) sau đây nhé.
 
 ![khong-gian-dep-voi-thiet-ke-tuong-xanh-la-mat](http://nhadep-group.com/images/root/tuvan/khong-gian-dep-voi-thiet-ke-tuong-xanh-la-mat/khong-gian-dep-voi-thiet-ke-tuong-xanh-la-mat-8.jpg)
+
 **[Không gian đẹp](http://nhadep-group.com/tu-van/1222-khong-gian-dep.html) với thiết kế tường xanh lạ mắt - Ảnh 1**
 
 **1. Tường xanh tạo hình dáng mới lạ cho kiến trúc**
