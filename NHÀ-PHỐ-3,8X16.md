@@ -34,4 +34,4 @@ Thiết kế còn thể hiện tính hiện đại qua từng ô cửa kính tro
 
 Những mảng xanh nho nhỏ cũng là điều không thể thiếu trong ngôi nhà phố mang cách hiện đại, bởi sự pha xen ấn tượng tạo nên một ngôi nhà phố mang màu sắc hiện đại giữa phố phường.
 
-** Thu Thảo – Nhà Đẹp**
+**Thu Thảo – Nhà Đẹp**
