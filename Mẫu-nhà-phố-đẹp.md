@@ -23,4 +23,5 @@ Sau đây, là một số [mẫu nhà phố đẹp](http://ngoinhadep.net.vn/mau
 **Mẫu nhà phố đẹp – Với màu trắng tinh khôi, thanh thoát ngôi nhà trở nên nổi bật giữa phố phường với vẻ đẹp sang trọng và đẳng cấp – Ảnh 5**
 
 **Tham khảo [Thiết kế nhà phố](http://ngoinhadep.net.vn/thiet-ke-nha-pho/) tại Nhà Đẹp**
+
 **Thu Thảo – Nhà Đẹp**
