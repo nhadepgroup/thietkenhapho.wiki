@@ -4,7 +4,7 @@ Các công trình cổ luôn là một phần không thể thiếu khi nói đ�
 
 ![nhung-ngoi-nha-co-dep-nhat-viet-nam-3](http://maubietthu.org/wp-content/uploads/2014/10/nhung-ngoi-nha-co-dep-nhat-viet-nam-3.jpg)
 
-** Ngôi nhà đẹp nhất trong những ngôi nhà của Công tử Bạc Liêu – Ảnh 1**
+**Ngôi nhà đẹp nhất trong những ngôi nhà của Công tử Bạc Liêu – Ảnh 1**
 
 Giàu có và nổi tiếng khắp 6 tỉnh miền Nam, giai thoại về Công tử Bạc Liêu đã tốn không ít giấy mực của báo chí. Ngay cả những câu chuyện truyền miệng về vị công tử nức danh này cũng vẫn được người dân kể cho nhau nghe. Và tất nhiên, trong những giai thoại câu chuyện ấy, đề tài hay được mọi người quan tâm chính là khối tài sản khổng lổ mà gia đình này sở hữu.
 
