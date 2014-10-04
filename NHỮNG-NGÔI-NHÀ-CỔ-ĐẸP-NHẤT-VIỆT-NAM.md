@@ -1,4 +1,3 @@
-
 Các công trình cổ luôn là một phần không thể thiếu khi nói đến lĩnh vực kiến trúc xây dựng. Dù trải qua hàng trăm năm hay hàng ngàn năm, thì những giá trị của nó vẫn không bị phai nhạt.
 
 ## 1. Nhà Công tử Bạc Liêu
