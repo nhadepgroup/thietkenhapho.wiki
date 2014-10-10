@@ -1,4 +1,4 @@
-Kiến trúc Tân cổ điển có ưu điểm: kết cấu nhẹ nhàng hơn cổ điển và kiểu dáng năng động như hiện đại. Vì vậy, phong cách này nhận được sự ưu ái của nhiều gia chủ, nhất là với những biệt thự tích hợp chức năng nghỉ dưỡng và sinh hoạt.
+_Kiến trúc Tân cổ điển _có ưu điểm: kết cấu nhẹ nhàng hơn cổ điển và kiểu dáng năng động như hiện đại. Vì vậy, phong cách này nhận được sự ưu ái của nhiều gia chủ, nhất là với những biệt thự tích hợp chức năng nghỉ dưỡng và sinh hoạt.
 
 ![mau-biet-thu-dep-1](http://nhadep-group.com/images/root/thietke/bietthu/thumbnail/mau-biet-thu-dep-1.jpg)
 
@@ -32,7 +32,7 @@ Trong [mẫu biệt thự đẹp](http://nhadep-group.com/kien-truc/biet-thu/126
 
 Còn mảng vườn thì như một bức tranh bức tranh nghệ thuật, phá vỡ những nguyên tắc thiết kế sân vườn cổ điển. Hoa xen cỏ, cỏ xen hoa, đá ẩn mình trong cỏ, nước ẩn mình trong đá… các nhân tố tự nhiên đều được hội tụ trong khu vườn này. 
 
-## 2. Bức tranh màu sắc tương phản trong mẫu biệt thự đẹp
+## 2. Bức tranh màu sắc tương phản trong _mẫu biệt thự đẹp_
 
 Hình dáng biệt thự Tân cổ điển được thiết kế theo hướng tối giản các chi tiết nên khi sử dụng màu sắc, kiến trúc sư phải lựa chọn kĩ lưỡng sắc độ, gam màu để làm sao biệt thự tuy đơn giản nhưng vẫn sang trọng.
 
