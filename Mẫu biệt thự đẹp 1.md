@@ -6,7 +6,7 @@ Khác vẻ trầm tư của **kiến trúc cổ điển**, nét sang trọng c�
 
 ## 1. [Mau biet thu dep](http://maubietthu.org/mau-biet-thu-dep-1/) với phong cách thấp tầng
 
-Không thể phủ nhận sức nóng của xu hướng biệt thự thấp tầng. Độ cao vừa phải, nét vẽ thanh mảnh mà cứng cáp tạo đặc điểm riêng cho kiến trúc một tầng. Tuy có phần đơn giản nhưng kiến trúc này lại rất gần gũi thiên nhiên và phù hợp với cuộc sống hiện đại.
+Không thể phủ nhận sức nóng của xu hướng **biệt thự thấp tầng**. Độ cao vừa phải, nét vẽ thanh mảnh mà cứng cáp tạo đặc điểm riêng cho kiến trúc một tầng. Tuy có phần đơn giản nhưng kiến trúc này lại rất gần gũi thiên nhiên và phù hợp với cuộc sống hiện đại.
 
 ![mau biet thu 1-5](http://maubietthu.org/wp-content/uploads/2014/10/mau-biet-thu-1-5.jpg)
 
@@ -26,14 +26,14 @@ Sân vườn biệt thự hiện đại chuộng nét đơn giản. Và chính v
 
 ![mau biet thu 1-2](http://maubietthu.org/wp-content/uploads/2014/10/mau-biet-thu-1-2.jpg)
 
-** Thiết kế sân vườn tự nhiên hài hòa với kiến trúc biệt thự đẹp – Ảnh 4**
+**Thiết kế sân vườn tự nhiên hài hòa với kiến trúc biệt thự đẹp – Ảnh 4**
 
 Một dải cỏ nhung xanh mướt trước thềm nhà, một vài viên sỏi dưới chân hồ bơi hay hai ba khóm câu kiểng trong sân nhà, chỉ cần có vậy ngôi nhà bạn cũng đã rất xinh và đẹp.
 
 ![mau biet thu 1-4](http://maubietthu.org/wp-content/uploads/2014/10/mau-biet-thu-1-4.jpg)
 
-** Cỏ xanh làm nền tô điểm cho sân vườn – Ảnh 5**
+**Cỏ xanh làm nền tô điểm cho sân vườn – Ảnh 5**
 
-Không cần kiêu sa và cũng không cần quá cầu kì, [http://maubietthu.org/mau-biet-thu-dep-1/](thiết kế biệt thự đẹp) vẫn toát lên vẻ sang trọng. Một ngôi nhà rộng rãi, đồ đạc được sắp xếp gọn gàng sẽ là tổ ấm hoàn hảo để bạn cùng gia đình thưởng thức những giây phút thoải mái bên người thân.
+Không cần kiêu sa và cũng không cần quá cầu kì, [thiết kế biệt thự đẹp](http://maubietthu.org/mau-biet-thu-dep-1/) vẫn toát lên vẻ sang trọng. Một ngôi nhà rộng rãi, đồ đạc được sắp xếp gọn gàng sẽ là tổ ấm hoàn hảo để bạn cùng gia đình thưởng thức những giây phút thoải mái bên người thân.
 
-**Minh Xuân  - Nhà Đẹp**
+**Minh Xuân - Nhà Đẹp**
