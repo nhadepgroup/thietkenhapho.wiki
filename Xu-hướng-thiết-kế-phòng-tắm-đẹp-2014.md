@@ -1,4 +1,4 @@
-Phòng tắm vốn được coi là không gian phụ nhưng lại đóng vai trò nghỉ ngơi thư giãn rất quan trọng. Một căn phòng đơn giản có đầy đủ lavabo, vệ sinh, chỗ tắm là đã có thể đáp ứng được những nhu cầu của con người rồi. Song nếu để nó hài hòa, có tính mỹ thuật và bổ sung thêm các chức năng khác thì Nhà Đẹp mời quí khách hàng chiêm ngưỡng những xu hướng thiết kế phòng tắm ưa chuộng năm 2014.
+Phòng tắm vốn được coi là không gian phụ nhưng lại đóng vai trò nghỉ ngơi thư giãn rất quan trọng. Một căn phòng đơn giản có đầy đủ lavabo, vệ sinh, chỗ tắm là đã có thể đáp ứng được những nhu cầu của con người rồi. Song nếu để nó hài hòa, có tính mỹ thuật và bổ sung thêm các chức năng khác thì [Nhà Đẹp](http://maubietthu.org/) mời quí khách hàng chiêm ngưỡng những [xu hướng thiết kế phòng tắm ưa chuộng](http://maubietthu.org/xu-huong-thiet-ke-phong-tam-dep-2014/) năm 2014.
 
 ![xu-huong-thiet-ke-phong-tam-dep-2014-8](http://maubietthu.org/wp-content/uploads/2014/10/xu-huong-thiet-ke-phong-tam-dep-2014-8.jpg)
 
@@ -8,13 +8,13 @@ Phòng tắm vốn được coi là không gian phụ nhưng lại đóng vai tr
 
 ![xu-huong-thiet-ke-phong-tam-dep-2014-14](http://maubietthu.org/wp-content/uploads/2014/10/xu-huong-thiet-ke-phong-tam-dep-2014-14.jpg)
 
-**Nội thất phòng tắm biệt thự theo phong cách spa – Ảnh 2**
+**[Nội thất phòng tắm biệt thự](http://maubietthu.org/thiet-ke-noi-that-phong-tam-biet-thu/) theo phong cách spa – Ảnh 2**
 
 Cuối tuần hay những lúc mệt mỏi, bạn muốn được massage, được đi spa để thư giãn. Có thể điều này khá mất công và tốn tiền. Vậy để tiết kiệm tại sao bạn không tự làm một spa thu nhỏ trong chính tổ ấm đáng yêu của mình cơ chứ. Nếu diện tích đủ rộng, bạn có thể tạo khoảng vườn nhỏ, có hoa cỏ để vừa thư giãn vừa ngắm cảnh. Bồn tắm rộng rãi và có thêm những chiếc giường nhỏ để bạn nằm thư giãn y như trong spa thực thụ.
 
 ![xu-huong-thiet-ke-phong-tam-dep-2014-13](http://maubietthu.org/wp-content/uploads/2014/10/xu-huong-thiet-ke-phong-tam-dep-2014-13.jpg)
 
- Phòng tắm kết hợp không gian thư giãn rộng rãi – Ảnh 3
+ **Phòng tắm kết hợp không gian thư giãn rộng rãi – Ảnh 3**
 
 Nhu cầu làm việc đồng nghĩa với nhu cầu nghỉ ngơi thư giãn. Vì vậy, hãy đầu tư cho mình một không gian sống thoải mái để cuộc sống của bạn thêm tươi đẹp.
 
@@ -24,7 +24,7 @@ Nhu cầu làm việc đồng nghĩa với nhu cầu nghỉ ngơi thư giãn. V�
 
  **Thảm thực vật xanh trong nhà tắm giúp không khí trong lành hơn – Ảnh 4**
 
-Gần gũi thiên nhiên hiểu nôm na là sống gần môi trường cỏ cây sông nước. Môi trường thiên nhiên giúp điều hòa khí hậu, làm không khí trong lành. Do đó, trong những năm gần đây thiết kế phòng tắm với thảm thực vật trở thành xu hướng rất hot. Vườn đứng hay tường xanh là cụm từ chỉ ngắn gọn cho mô hình trồng cây trên tường. Chỉ cần không ngại khó khăn, chịu khó chăm sóc thì bạn có thể sở hữu được một bức tường tuyệt vời rồi.
+Gần gũi thiên nhiên hiểu nôm na là sống gần môi trường cỏ cây sông nước. Môi trường thiên nhiên giúp điều hòa khí hậu, làm không khí trong lành. Do đó, trong những năm gần đây thiết kế phòng tắm với thảm thực vật trở thành xu hướng rất hot. **Vườn đứng** hay **tường xanh** là cụm từ chỉ ngắn gọn cho mô hình trồng cây trên tường. Chỉ cần không ngại khó khăn, chịu khó chăm sóc thì bạn có thể sở hữu được một bức tường tuyệt vời rồi.
 
 Khi chọn thảm thực vật cho nhà tắm, bạn cần lựa chọn loài cây nhỏ như câu bụi và có khả năng sống tốt. Bởi môi trường nhà tắm khép kín sẽ ảnh hưởng ít nhiều đến quá trình sinh trưởng của cây.
 
@@ -42,7 +42,7 @@ Kiểu dáng hiện đại, gọn gàng, thông thoáng của phòng tắm đứ
 
 Đồ dùng cũng được tối giản nhường lại diện tích cho không gian, nên dù diện tích chật hẹp thì bạn vẫn có cảm giác chúng rộng lớn thoải mái.
 
-## 4. Phòng tắm làm bằng chất liệu tự nhiên
+## 4. [Phòng tắm](http://maubietthu.org/thiet-ke-noi-that-phong-tam-da-chuc-nang/) làm bằng chất liệu tự nhiên
  
 ![http://maubietthu.org/wp-content/uploads/2014/10/xu-huong-thiet-ke-phong-tam-dep-2014-10.jpg](http://maubietthu.org/wp-content/uploads/2014/10/xu-huong-thiet-ke-phong-tam-dep-2014-2.jpg)
 
@@ -91,5 +91,7 @@ Chút quyến rũ, chút đam mê sẽ mang lại cảm giác mới mẻ cho kh�
 Xu hướng thiết kế phòng tắm năm 2014 không chỉ dừng lại ở đây mà còn phát triển hơn nữa. Do đó, nếu bạn đã ưng ý được xu hướng nào thì hãy thực hiện ngay đi nhé.
 
 **Ảnh: sưu tầm**
+
 **Minh xuân – Nhà Đẹp**
+
 **Tham khảo [thiết kế nội thất biệt thự](http://maubietthu.org/thiet-ke-noi-that-biet-thu/) tại Nhà Đẹp**
