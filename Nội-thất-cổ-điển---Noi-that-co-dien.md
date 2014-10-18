@@ -18,7 +18,7 @@ Nội thất cổ điển được trang trí tỉ mỉ, cầu kỳ mà chủ y�
 
 Ngôi nhà cổ điển phải là một tác tác phẩm mang tính nghệ thuật cao, từ phòng khách, phòng bếp, phòng ngủ, làm việc giải trí thể hiện sự sang trọng.
 
-[ noi that co dien](http://nhadep-group.com/images/root/noithat/bietthu/thumbnail/noi-that-co-dien/noi-that-co-dien-1.jpg)
+![noi that co dien](http://nhadep-group.com/images/root/noithat/bietthu/thumbnail/noi-that-co-dien/noi-that-co-dien-1.jpg)
 
 **Mẫu nội thất biệt thự - Ảnh 2**
 
