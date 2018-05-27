@@ -1,0 +1,6 @@
+Kiến trúc biệt thự 3 tầng đẹp kiểu châu được thiết kế xây dựng năm 2015 tức cách đây đã 3 năm rồi nhưng nhận thấy vẫn còn vẹn nguyên phong cách kiến trúc biệt thự sân vườn không lỗi thời nên ban biên tập công ty thiết kế xây dựng Nhà Đẹp Mới cập nhật lại để anh chị và các bạn tham khảo thêm.
+![biệt thự 3 tầng kiểu châu âu](https://thietkenhadepmoi.net/wp-content/uploads/2017/12/mau-biet-thu-3-tang-kieu-phap-dep-2018.jpg)
+Đây là mẫu biệt thự 3 tầng mang phong cách kiến trúc mái thái Á Đông nhưng cách điệu theo hình khối có hoa văn mang nét cổ điển Pháp phong cách tân cổ điển với ngoại thất sơn trắng và tông màu xanh đen giúp cho kiến trúc biệt thự kiểu châu âu không bị lỗi thời
+![biet thu 3 tang kieu chau au](https://thietkenhadepmoi.net/wp-content/uploads/2017/12/mau-nha-biet-thu-4-tang-dep-rong-9m.jpg)
+Chủ nhân của mẫu biệt thự 3 tầng kiểu pháp đẹp là anh Thao ở Sông Trầu Trảng Bom Đồng Nai có diện tích mặt tiền ngang 12m nhưng xây nhà biệt thự 3 tầng đẹp ngang 9m sâu gần 18m còn lại chừa lối đi bên hông nhà cho thoáng.
+Kiến trúc biệt thự 3 tầng kiểu châu âu đẹp hiện được công ty thiết kế xây dựng Nhà Đẹp Mới thi công phần thô dự kiến hoàn thiện có cả nội thất trong 3 tháng còn lại. Mời quý vị và các bạn xem thêm thông tin mẫu biệt thự 3 tầng kiểu pháp này tại đây: [biệt thự 3 tầng đẹp](https://www.flickr.com/people/thietkenhadep/)
